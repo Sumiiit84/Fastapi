@@ -1,0 +1,16 @@
+Student_ID,Name,Gender,Study_Hours,Attendance_Pct,Math_Score,Science_Score,English_Score,Extracurricular
+101,Aarav,M,5.5,92,88,85,78,Sports
+102,Priya,F,7.0,96,95,91,89,Music
+103,Rohan,M,2.5,70,58,62,65,
+104,Sneha,F,6.0,88,84,88,92,Art
+105,Vikram,M,4.0,82,72,70,68,Sports
+106,Ananya,F,8.0,98,98,96,94,Debate
+107,Karan,M,1.5,65,45,50,55,
+108,Meera,F,5.0,90,80,82,85,Music
+109,Arjun,M,3.5,78,66,64,60,Sports
+110,Divya,F,6.5,94,90,89,91,Debate
+111,Siddharth,M,4.5,85,76,74,72,Art
+112,Neha,F,7.5,95,93,94,90,Music
+113,Rahul,M,3.0,75,60,58,62,
+114,Kavya,F,5.5,89,82,80,86,Sports
+115,Aditya,M,6.0,91,87,84,80,Debate
